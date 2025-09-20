@@ -1,0 +1,27 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "w1",
+          "name": "Cloud Accounts",
+          "text": "Connected (2), Not Connected (2)",
+          "chart": {
+            "type": "donut",
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#3b82f6" },
+              { "label": "Not Connected", "value": 2, "color": "#e5e7eb" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "title": "CWPP Dashboard",
+      "widgets": []
+    }
+  ]
+}
